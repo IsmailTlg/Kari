@@ -10,7 +10,7 @@
 
 Ce dépôt contient la conception complète et l'implémentation de la base de données relationnelle permettant à **Hassan** (gérant), **Salma** (accueil) et **Youssef** (apprenti) de fiabiliser les données et d'interroger l'activité via 10 questions métier :
 
-* `docs/erd.png` (et/ou `.pdf`) : Diagramme Entité-Association (ERD).
+* `docs/erd.png` : Diagramme Entité-Association (ERD).
 * `schema.sql` : Script DDL de création de la base et des tables avec contraintes d'intégrité.
 * `seed.sql` : Jeu de données nettoyé et cohérent.
 * `queries.sql` : Les 10 requêtes SQL métier numérotées et commentées.
@@ -20,7 +20,7 @@ Ce dépôt contient la conception complète et l'implémentation de la base de d
 
 ## 2. Installation et exécution
 
-* **SGBD utilisé :** `[MySQL 8.x / PostgreSQL 16.x]`
+* **SGBD utilisé :** `[MySQL 8.0]`
 
 ```bash
 # 1. Créer la base de données et la structure des tables
@@ -28,15 +28,14 @@ mysql -u root -p < schema.sql
 # (PostgreSQL : psql -U postgres -f schema.sql)
 
 # 2. Alimenter la base avec le jeu de données nettoyé
-mysql -u root -p kari < seed.sql
-# (PostgreSQL : psql -U postgres -d kari -f seed.sql)
+mysql -u root -p kari_db < seed.sql
+# (PostgreSQL : psql -U postgres -d kari_db -f seed.sql)
 
 # 3. Exécuter les 10 requêtes métier
-mysql -u root -p kari < queries.sql
-# (PostgreSQL : psql -U postgres -d kari -f queries.sql)
+mysql -u root -p kari_db < queries.sql
+# (PostgreSQL : psql -U postgres -d kari_db -f queries.sql)
 ```
 
-*(Adaptez le nom de la base `kari` ou `kraya` selon le nom exact défini dans votre `schema.sql`.)*
 
 ---
 
