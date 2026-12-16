@@ -1,5 +1,5 @@
 
---INSERTING VALUES INTO CLIENTS
+-- INSERTING VALUES INTO CLIENTS
 INSERT INTO CLIENTS
 VALUES
 ("0612345601", "El Amrani", "Karim", "karim.elamrani@exemple.ma", "Nador", "2015-06-12", "Facebook", NULL),
@@ -13,21 +13,17 @@ VALUES
 ("0690123409", "Garcia", "Lucia", "lucia.garcia@exemple.es", "Malaga", "2014-10-03", "Booking", "visiteuse MRE amie"),
 ("0601234510", "Bouzid", "Anas", "anas.bouzid@exemple.ma", "Nador", "2022-12-01", "Facebook", "jamais loue");
 
---INSERTING VALUES INTO VEHICULES
-INSERT INTO CLIENTS
+-- INSERTING VALUES INTO VEHICULES
+INSERT INTO VEHICULES 
 VALUES
-("0612345601", "El Amrani", "Karim", "karim.elamrani@exemple.ma", "Nador", "2015-06-12", "Facebook", NULL),
-("0623456702", "Benali", "Sara", "sara.benali@exemple.ma", "Nador", "2019-03-04", "bouche-a-oreille", NULL),
-("0634567803", "Ouazzani", "Mehdi", "mehdi.ouazzani@exemple.ma", "Selouane", "2012-11-20", "passage", NULL),
-("0645678904", "Haddou", "Nadia", "nadia.haddou@exemple.ma", "Nador", "2020-09-15", "Facebook", NULL),
-("0656789005", "Martin", "Julien", "julien.martin@exemple.fr", "Lyon", "2010-01-08", "Booking", NULL),
-("0667890106", "Ait Brahim", "Youssra", "youssra.aitbrahim@exemple.ma", "Zaio", "2018-07-30", "bouche-a-oreille", NULL),
-("0678901207", "Tahiri", "Omar", "omar.tahiri@exemple.ma", "Nador", "2016-05-22", "passage", "bon client"),
-("0689012308", "Rahmouni", "Imane", "imane.rahmouni@exemple.ma", "Al Hoceima", "2021-02-11", "Instagram", NULL),
-("0690123409", "Garcia", "Lucia", "lucia.garcia@exemple.es", "Malaga", "2014-10-03", "Booking", "visiteuse MRE amie"),
-("0601234510", "Bouzid", "Anas", "anas.bouzid@exemple.ma", "Nador", "2022-12-01", "Facebook", "jamais loue");
+("48213-A-6", "Dacia", "Logan", 2021, "diesel", "blanc", 25000, 45200),
+("51877-B-6", "Renault", "Clio 5", 2022, "essence", "gris", 30000, 31800),
+("60342-A-6", "Peugeot", "208", 2023, "essence", "rouge", 35000, 18900),
+("37129-D-6", "Hyundai", "Accent", 2020, "diesel", "noir", 28000, 78400),
+("55901-B-6", "Dacia", "Duster", 2022, "diesel", "bleu", 45000, 40150),
+("62458-A-6", "Toyota", "Corolla Hybride", 2024, "hybride", "blanc", 60000, 9600);
 
---INSERTING VALUES INTO ENTRETIENS
+-- INSERTING VALUES INTO ENTRETIENS
 INSERT INTO ENTRETIENS
 VALUES
 ("E01", "48213-A-6", "vidange", "2026-09-20", "2026-09-20", 45000, "46000 km"),
@@ -40,7 +36,7 @@ VALUES
 ("E08", "48213-A-6", "vidange", "2027-01-02", NULL, 45000, NULL),
 ("E09", "62458-A-6", "revision", "2027-03-15", NULL, 120000, NULL);
 
---INSERTING VALUES INTO RESERVATIONS 
+-- INSERTING VALUES INTO RESERVATIONS 
 INSERT INTO RESERVATIONS
 VALUES
 ("R001", "0612345601", "48213-A-6", 25000, 200000, "2026-09-05", "2026-09-08", "terminee", NULL),
@@ -67,7 +63,7 @@ VALUES
 ("R022", "0623456702", "48213-A-6", 25000, 200000, "2027-01-15", "2027-01-17", "confirmee", NULL);
 
 
---INSERTING VALUES INTO PAIEMENTS
+-- INSERTING VALUES INTO PAIEMENTS
 INSERT INTO PAIEMENTS 
 VALUES
 ("P001", "R001", "2026-09-08", 75000, "especes"),
