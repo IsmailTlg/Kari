@@ -28,12 +28,12 @@ mysql -u root -p < schema.sql
 # (PostgreSQL : psql -U postgres -f schema.sql)
 
 # 2. Alimenter la base avec le jeu de données nettoyé
-mysql -u root -p kari_db < seed.sql
-# (PostgreSQL : psql -U postgres -d kari_db -f seed.sql)
+mysql -u root -p kari < seed.sql
+# (PostgreSQL : psql -U postgres -d kari -f seed.sql)
 
 # 3. Exécuter les 10 requêtes métier
-mysql -u root -p kari_db < queries.sql
-# (PostgreSQL : psql -U postgres -d kari_db -f queries.sql)
+mysql -u root -p kari < queries.sql
+# (PostgreSQL : psql -U postgres -d kari -f queries.sql)
 ```
 
 
