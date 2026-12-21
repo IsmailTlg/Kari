@@ -1,4 +1,4 @@
-USE KARI_DB2;
+USE KARI_DB;
 
 -- 1
 SELECT *
