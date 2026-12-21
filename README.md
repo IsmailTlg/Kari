@@ -58,7 +58,7 @@ mysql -u root -p < queries.sql
 
 ### 3.3 Diagramme ERD
 
-![Diagramme ERD](docs/erd.png)
+![Diagramme ERD](docs/Kari_db_v2.png)
 
 La relation `N:N` entre `CLIENTS` et `VEHICULES` est portée par `RESERVATIONS`, qui conserve la période (`DATE_DEBUT`, `DATE_FIN`), le statut (`STATUT`), la caution (`CAUTION_CENTIMES`) et le tarif (`PRIX_JOUR_CENTIMES`).
 
